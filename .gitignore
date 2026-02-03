@@ -1,0 +1,5 @@
+.env
+venv/
+__pycache__/
+.DS_Store
+lab2_video.mp4
